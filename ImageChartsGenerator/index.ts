@@ -1,7 +1,7 @@
 /**
  * ImageChartsGenerator - Generic Image-Charts PCF Component
  * Supports all chart types through chartType and customParams properties
- * @version 1.0.0
+ * @version 1.0.2
  */
 
 import { IInputs, IOutputs } from "./generated/ManifestTypes";

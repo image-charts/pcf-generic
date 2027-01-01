@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <manifest>
-  <control namespace="ImageCharts" constructor="ImageChartsGenerator" version="1.0.0" display-name-key="ImageChartsGenerator" description-key="Generic Image-Charts generator - supports all chart types" control-type="standard">
+  <control namespace="ImageCharts" constructor="ImageChartsGenerator" version="1.0.2" display-name-key="ImageChartsGenerator" description-key="Generic Image-Charts generator - supports all chart types" control-type="standard">
 
     <property name="accountId" display-name-key="Account ID" of-type="SingleLine.Text" usage="input" required="false" />
     <property name="secretKey" display-name-key="Secret Key" of-type="SingleLine.Text" usage="input" required="false" />
